@@ -1,0 +1,552 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Latido Animal — Veterinaria</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav>
+      <a href="#hero" class="nav-logo">
+        <div class="nav-logo-icon">🐾</div>
+        Latido <span>Animal</span>
+      </a>
+
+      <button class="nav-hamburger" id="hamburger" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="#animales">Animales</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#equipo">Equipo</a></li>
+        <li><a href="#contacto">Ubicación</a></li>
+        <li>
+          <a
+            href="#"
+            class="nav-cta"
+            onclick="
+              openModal();
+              return false;
+            "
+            >Contactanos</a
+          >
+        </li>
+      </ul>
+    </nav>
+
+    <section id="hero">
+      <div class="hero-content">
+        <div class="hero-badge">Veterinaria de confianza</div>
+        <h1 class="hero-title">Aquí los<br /><em>tratamos bien</em></h1>
+        <p class="hero-subtitle">
+          Cuidado profesional y amoroso para perros, gatos y conejos en el
+          corazón de la ciudad. Sin turno, sin esperas innecesarias.
+        </p>
+        <div class="hero-stat">
+          <div class="hero-stat-icon">🏅</div>
+          <div class="hero-stat-text">
+            <strong>+500 familias</strong>
+            <span>nos eligen para cuidar a sus mascotas</span>
+          </div>
+        </div>
+        <div class="hero-buttons">
+          <button class="btn-primary" onclick="openModal()">Contactanos</button>
+          <a href="#servicios" class="btn-secondary">Ver servicios</a>
+        </div>
+      </div>
+      <div class="hero-image-wrap">
+        <div class="hero-image-frame">
+          <img
+            src="./hero_Vet.jpg"
+            alt="Veterinarios cuidando a un gato y un perro en Latido Animal"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section id="propuesta">
+      <div class="section-header centered">
+        <span class="section-tag">¿Por qué Latido Animal?</span>
+        <h2 class="section-title">Tu mascota merece lo mejor</h2>
+        <p class="section-subtitle">
+          Nos comprometemos con el bienestar de tu animal desde el primer día.
+        </p>
+      </div>
+      <div class="propuesta-grid">
+        <div class="propuesta-card">
+          <div class="propuesta-icon">🩺</div>
+          <h3>Atención profesional</h3>
+          <p>
+            Contamos con veterinarios especializados y equipamiento moderno para
+            cuidar la salud de tu mascota en cada visita.
+          </p>
+        </div>
+        <div class="propuesta-card">
+          <div class="propuesta-icon">💛</div>
+          <h3>Trato cercano y cálido</h3>
+          <p>
+            Cada animal es único. Nos tomamos el tiempo necesario para entender
+            a tu mascota y hacerla sentir segura y cómoda.
+          </p>
+        </div>
+        <div class="propuesta-card">
+          <div class="propuesta-icon">🚪</div>
+          <h3>Sin turno previo</h3>
+          <p>
+            Podés venir cuando lo necesités. Atendemos de lunes a viernes de
+            15:00 a 20:00 hs sin necesidad de reservar.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="animales">
+      <div class="section-header centered">
+        <span class="section-tag">Nuestros pacientes</span>
+        <h2 class="section-title">Animales que atendemos</h2>
+        <p class="section-subtitle">
+          Especializados en las mascotas más queridas de las familias urbanas.
+        </p>
+      </div>
+      <div class="animales-grid">
+        <div class="animal-card">
+          <div class="animal-img">🐶</div>
+          <div class="animal-info">
+            <h3>Perros</h3>
+            <p>
+              Consultas, vacunas, cirugías, baño y más. Tu perro en manos
+              expertas y cariñosas.
+            </p>
+          </div>
+        </div>
+        <div class="animal-card">
+          <div class="animal-img">🐱</div>
+          <div class="animal-info">
+            <h3>Gatos</h3>
+            <p>
+              Atención especializada para felinos. Sabemos cómo hacer que se
+              sientan tranquilos y seguros.
+            </p>
+          </div>
+        </div>
+        <div class="animal-card">
+          <div class="animal-img">🐰</div>
+          <div class="animal-info">
+            <h3>Conejos</h3>
+            <p>
+              Cuidado integral para conejos. Revisaciones, nutrición y atención
+              especializada para pequeños.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios">
+      <div class="section-header">
+        <span class="section-tag">Lo que ofrecemos</span>
+        <h2 class="section-title">Nuestros servicios</h2>
+        <p class="section-subtitle">
+          Todo lo que tu mascota necesita en un solo lugar.
+        </p>
+      </div>
+      <div class="servicios-grid">
+        <div class="servicio-card">
+          <div class="servicio-icon salud">🩺</div>
+          <div class="servicio-body">
+            <h3>Salud</h3>
+            <p>
+              Atención médica completa para mantener a tu mascota sana y feliz
+              durante toda su vida.
+            </p>
+            <div class="servicio-tags">
+              <span class="tag">Consultas</span>
+              <span class="tag">Vacunas</span>
+              <span class="tag">Cirugías</span>
+              <span class="tag">Análisis</span>
+            </div>
+          </div>
+        </div>
+        <div class="servicio-card">
+          <div class="servicio-icon estetica">✂️</div>
+          <div class="servicio-body">
+            <h3>Estética</h3>
+            <p>
+              Tu mascota siempre impecable. Servicios de peluquería y cuidado
+              estético de calidad.
+            </p>
+            <div class="servicio-tags">
+              <span class="tag">Baño</span>
+              <span class="tag">Peluquería</span>
+              <span class="tag">Corte de uñas</span>
+            </div>
+          </div>
+        </div>
+        <div class="servicio-card">
+          <div class="servicio-icon bienestar">🏡</div>
+          <div class="servicio-body">
+            <h3>Bienestar</h3>
+            <p>
+              Para cuando necesitás salir. Tu mascota estará en manos cariñosas
+              mientras no estás.
+            </p>
+            <div class="servicio-tags">
+              <span class="tag">Guardería</span>
+              <span class="tag">Hospedaje</span>
+              <span class="tag">Adiestramiento</span>
+            </div>
+          </div>
+        </div>
+        <div class="servicio-card">
+          <div class="servicio-icon comercial">🛒</div>
+          <div class="servicio-body">
+            <h3>Tienda</h3>
+            <p>
+              Encontrá todo lo que necesitás para tu mascota en nuestra tienda
+              dentro de la clínica.
+            </p>
+            <div class="servicio-tags">
+              <span class="tag">Alimentos</span>
+              <span class="tag">Accesorios</span>
+              <span class="tag">Medicamentos</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="elegirnos">
+      <div>
+        <div class="section-header">
+          <span class="section-tag">Nuestra diferencia</span>
+          <h2 class="section-title">¿Por qué elegirnos?</h2>
+          <p class="section-subtitle">
+            No somos solo una veterinaria. Somos el lugar donde tu mascota es
+            familia.
+          </p>
+        </div>
+        <ul class="elegirnos-list">
+          <li class="elegirnos-item">
+            <div class="elegirnos-check">✓</div>
+            <div>
+              <h4>Equipo con experiencia real</h4>
+              <p>
+                Nuestros veterinarios tienen años de experiencia con perros,
+                gatos y conejos urbanos.
+              </p>
+            </div>
+          </li>
+          <li class="elegirnos-item">
+            <div class="elegirnos-check">✓</div>
+            <div>
+              <h4>Ambiente tranquilo y sin estrés</h4>
+              <p>
+                Diseñamos el espacio para que tu mascota se sienta cómoda desde
+                que entra.
+              </p>
+            </div>
+          </li>
+          <li class="elegirnos-item">
+            <div class="elegirnos-check">✓</div>
+            <div>
+              <h4>Comunicación clara y honesta</h4>
+              <p>
+                Te explicamos todo lo que necesitás saber sobre la salud de tu
+                mascota sin tecnicismos.
+              </p>
+            </div>
+          </li>
+          <li class="elegirnos-item">
+            <div class="elegirnos-check">✓</div>
+            <div>
+              <h4>Precios accesibles y transparentes</h4>
+              <p>Sin costos ocultos. Sabés exactamente qué pagás y por qué.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="elegirnos-visual">
+        <h3>Nuestro horario</h3>
+        <p>Estamos disponibles para vos y tu mascota</p>
+        <div class="horario-grid">
+          <div class="horario-item">
+            <div class="dia">Lunes a viernes</div>
+            <div class="hora">15:00 — 20:00</div>
+          </div>
+          <div class="horario-item horario-cerrado">
+            <div class="dia">Sábado y domingo</div>
+            <div class="hora">Cerrado</div>
+          </div>
+        </div>
+        <button class="btn-white" onclick="openModal()">
+          Escribinos ahora
+        </button>
+      </div>
+    </section>
+
+    <section id="testimonios">
+      <div class="section-header centered">
+        <span class="section-tag">Lo que dicen</span>
+        <h2 class="section-title">Familias que nos eligen</h2>
+        <p class="section-subtitle">
+          Más de 500 familias confían en Latido Animal para cuidar a sus
+          mascotas.
+        </p>
+      </div>
+      <div class="testimonios-grid">
+        <div class="testimonio-card">
+          <div class="testimonio-stars">★★★★★</div>
+          <p class="testimonio-text">
+            "Llevé a mi gata Mía asustada y la trataron con una paciencia
+            increíble. Se nota que realmente aman lo que hacen. ¡No cambio de
+            veterinaria!"
+          </p>
+          <div class="testimonio-author">
+            <div class="testimonio-avatar">LG</div>
+            <div class="testimonio-author-info">
+              <strong>Laura González</strong>
+              <span>Dueña de Mía 🐱</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonio-card">
+          <div class="testimonio-stars">★★★★★</div>
+          <p class="testimonio-text">
+            "El trato es excelente, sin turno y siempre atentos. Mi perro Rocky
+            antes le tenía miedo al veterinario y ahora entra contento.
+            ¡Recomendadísimos!"
+          </p>
+          <div class="testimonio-author">
+            <div class="testimonio-avatar">MR</div>
+            <div class="testimonio-author-info">
+              <strong>Martín Rodríguez</strong>
+              <span>Dueño de Rocky 🐶</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonio-card">
+          <div class="testimonio-stars">★★★★★</div>
+          <p class="testimonio-text">
+            "Tengo un conejo y no es fácil encontrar vets que sepan atenderlos
+            bien. En Latido Animal lo tratan como se merece. Muy profesionales y
+            cálidos."
+          </p>
+          <div class="testimonio-author">
+            <div class="testimonio-avatar">SC</div>
+            <div class="testimonio-author-info">
+              <strong>Sofía Castro</strong>
+              <span>Dueña de Tito 🐰</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="equipo">
+      <div class="section-header centered">
+        <span class="section-tag">Nuestro equipo</span>
+        <h2 class="section-title">Los que cuidan a tu mascota</h2>
+        <p class="section-subtitle">
+          Profesionales apasionados por los animales y comprometidos con tu
+          tranquilidad.
+        </p>
+      </div>
+      <div class="equipo-grid">
+        <div class="equipo-card">
+          <div class="equipo-photo">👩‍⚕️</div>
+          <div class="equipo-info">
+            <h3>Dra. Valentina Suárez</h3>
+            <div class="equipo-rol">Directora médica · Medicina general</div>
+            <p>
+              10 años de experiencia en clínica de pequeños animales.
+              Especialista en medicina felina.
+            </p>
+          </div>
+        </div>
+        <div class="equipo-card">
+          <div class="equipo-photo">👨‍⚕️</div>
+          <div class="equipo-info">
+            <h3>Dr. Nicolás Herrera</h3>
+            <div class="equipo-rol">Veterinario · Cirugía y salud canina</div>
+            <p>
+              Especializado en cirugía y rehabilitación. Amante de los perros
+              con 8 años de trayectoria.
+            </p>
+          </div>
+        </div>
+        <div class="equipo-card">
+          <div class="equipo-photo">👩‍⚕️</div>
+          <div class="equipo-info">
+            <h3>Dra. Camila Ríos</h3>
+            <div class="equipo-rol">
+              Veterinaria · Animales exóticos y conejos
+            </div>
+            <p>
+              Referente en atención de conejos y pequeños mamíferos. Trato
+              delicado y meticuloso.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <div>
+        <div class="section-header">
+          <span class="section-tag">Encontranos</span>
+          <h2 class="section-title">Contacto y ubicación</h2>
+          <p class="section-subtitle">
+            Estamos en el corazón de la ciudad, listos para atenderte.
+          </p>
+        </div>
+        <div class="contacto-info">
+          <div class="contacto-item">
+            <div class="contacto-item-icon">📍</div>
+            <div class="contacto-item-text">
+              <strong>Dirección</strong>
+              <span>Av. San Martín 1240, Buenos Aires</span>
+            </div>
+          </div>
+          <div class="contacto-item">
+            <div class="contacto-item-icon">🕒</div>
+            <div class="contacto-item-text">
+              <strong>Horario</strong>
+              <span>Lunes a viernes · 15:00 a 20:00 hs</span>
+            </div>
+          </div>
+          <div class="contacto-item">
+            <div class="contacto-item-icon">📧</div>
+            <div class="contacto-item-text">
+              <strong>Email</strong>
+              <span>latidoanimal@gmail.com</span>
+            </div>
+          </div>
+          <div class="contacto-item">
+            <div class="contacto-item-icon">📱</div>
+            <div class="contacto-item-text">
+              <strong>WhatsApp</strong>
+              <span>+54 9 11 0000-0000</span>
+            </div>
+          </div>
+        </div>
+        <div class="contacto-buttons">
+          <button class="btn-white" onclick="openModal()">Escribirnos</button>
+        </div>
+      </div>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3283.8684335036537!2d-58.44984842425954!3d-34.60748827295294!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcca11ea841921%3A0x32918567d048e369!2sAv.%20S.%20Mart%C3%ADn%201240%2C%20C1416%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1774988860539!5m2!1ses!2sar"
+        width="600"
+        height="450"
+        style="border: 0"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+      ></iframe>
+    </section>
+
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo">
+            <div class="nav-logo-icon">🐾</div>
+            Latido <span>Animal</span>
+          </a>
+          <p>
+            Cuidamos a tu mascota con el amor y la profesionalidad que merece.
+            Porque aquí los tratamos bien.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="#propuesta">Nosotros</a></li>
+            <li><a href="#animales">Animales</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#equipo">Equipo</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Horario</h4>
+          <ul>
+            <li><a href="#">Lunes — 15:00 a 20:00</a></li>
+            <li><a href="#">Martes — 15:00 a 20:00</a></li>
+            <li><a href="#">Miércoles — 15:00 a 20:00</a></li>
+            <li><a href="#">Jueves — 15:00 a 20:00</a></li>
+            <li><a href="#">Viernes — 15:00 a 20:00</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Latido Animal. Todos los derechos reservados.</span>
+        <div class="footer-social">
+          <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <a
+      href="https://wa.me/543816035947"
+      target="_blank"
+      class="whatsapp-float"
+      title="Escribinos por WhatsApp"
+    >
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+        />
+      </svg>
+    </a>
+
+    <div
+      class="modal-overlay"
+      id="modalOverlay"
+      onclick="closeModalOnOverlay(event)"
+    >
+      <div class="modal">
+        <button class="modal-close" onclick="closeModal()">✕</button>
+        <h2>Contactanos</h2>
+        <p>Completá el formulario y te respondemos a la brevedad.</p>
+        <div class="form-group">
+          <label>Tu nombre</label>
+          <input type="text" placeholder="Ej: María García" />
+        </div>
+        <div class="form-group">
+          <label>Tu email</label>
+          <input type="email" placeholder="correo@ejemplo.com" />
+        </div>
+        <div class="form-group">
+          <label>Tu mascota</label>
+          <select>
+            <option value="">Seleccioná una opción</option>
+            <option>Perro</option>
+            <option>Gato</option>
+            <option>Conejo</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Mensaje</label>
+          <textarea placeholder="¿En qué podemos ayudarte?"></textarea>
+        </div>
+        <button class="form-submit" onclick="validarFormulario()">
+          Enviar mensaje
+        </button>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
